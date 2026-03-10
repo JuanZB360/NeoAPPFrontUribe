@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoAppFrontUribe</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="w-screen h-full flex flex-col justify-center items-center">
+    <section class="w-96 mt-10 flex flex-col justify-center items-start">
+        <h1 class="text-2xl font-bold">Bienvenido a NeoAppFrontUribe</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sapiente voluptates libero commodi odit consectetur ipsam veniam, ab perspiciatis sint quidem porro voluptatem quod adipisci quam alias tempore nostrum nam! Eius?</p>
+    </section>
+    <section class="w-96 border border-gray-300 rounded-xl flex justify-center items-center mt-5 p-10 bg-gray-500/50">
+        <form action="" method="post" class="block border border-gray-300">
+            <div class="mx-auto group my-5 flex justify-center items-center relative">
+                <label for="name" class="absolute left-0">Nombre</label>
+                <input type="text" name="name" id="name" placeholder=" " class="w-full outline-none border-b-1 border-gray-700">
+            </div>
+            <div class="border border-gray-700 mx-auto group my-5 relative">
+                <label for="password" class="absolute left-0  text-base">Contraseña</label>
+                <input type="password" name="password" id="password" placeholder=" ">
+            </div>
+            <div class="border border-gray-700 mx-auto group my-5">
+                <label for="email">Correo</label>
+                <input type="email" name="email" id="email">
+            </div>
+            <div class="border border-gray-700 mx-auto group my-5">
+                <label for="document">CC</label>
+                <input type="number" name="document" id="document">
+            </div>
+            <div class="border border-gray-700 mx-auto group my-5 flex justify-center items-center">
+                <button type="submit" class="w-20 h-8 bg-blue-400 rounded-xl">Enviar</button>
+            </div>
+        </form>
+    </section>
+</body>
+</html>
